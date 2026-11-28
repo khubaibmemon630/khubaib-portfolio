@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Khubaib — Portfolio | Frontend Developer &amp; Graphic Designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=4">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<canvas id="smoke" aria-hidden="true"></canvas>
+<header><div class="wrap"><a class="mark" href="#top">Khubaib<small>Portfolio</small></a><nav><a href="#skills">Skills</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+<main id="top">
+<div class="wrap hero">
+<div>
+<p class="kick">Welcome to my portfolio</p>
+<h1>Khubaib</h1>
+<p class="role">Frontend developer and graphic designer</p>
+<p class="lead">I create websites, designs and engaging digital experiences.</p>
+<div class="acts"><a class="btn solid" href="#skills">View my portfolio</a><a class="btn" href="#contact">Get in touch</a></div>
+</div>
+<div class="arch"><div class="in"><img src="profile.jpg" alt="Portrait of Khubaib"></div></div>
+</div>
+
+<section id="skills"><div class="wrap">
+<h2 class="rv">My Skills</h2>
+<p class="intro rv">Click a skill to see my work in it.</p>
+<div class="sk-grid">
+<button class="sk rv" data-open="video" style="--d:.05s"><span class="th four"><img src="poster-1.jpg" alt=""><img src="poster-3.jpg" alt=""><img src="poster-4.jpg" alt=""><img src="poster-5.jpg" alt=""><span class="pl"><i></i></span></span><span class="cap"><span><b>Video Editing</b><span>4 videos</span></span><span class="go">Watch</span></span></button>
+<button class="sk rv" data-open="graphic" style="--d:.12s"><span class="th three"><img src="banner.jpg" alt=""><img src="design-nexa.jpg" alt=""><img src="design-velora.jpg" alt=""></span><span class="cap"><span><b>Graphic Design</b><span>Banner and perfume ads</span></span><span class="go">View</span></span></button>
+<button class="sk rv" data-open="excel" style="--d:.19s"><span class="th"><span class="xt"></span></span><span class="cap"><span><b>Microsoft Excel</b><span>2 projects</span></span><span class="go">Open</span></span></button>
+<button class="sk rv" data-open="word" style="--d:.26s"><span class="th"><span class="wt"><i></i><i></i><i></i><i></i></span></span><span class="cap"><span><b>Microsoft Word</b><span>Brand proposal</span></span><span class="go">Open</span></span></button>
+<button class="sk rv" data-open="ppt" style="--d:.33s"><span class="th"><span class="pt"><b></b><s></s></span></span><span class="cap"><span><b>Microsoft PowerPoint</b><span>Sample slides</span></span><span class="go">Open</span></span></button>
+</div>
+<div class="mini">
+<button class="sk rv" data-open="web"><span class="cap"><span><b>HTML</b></span><span class="go">See my site</span></span></button>
+<button class="sk rv" data-open="web"><span class="cap"><span><b>CSS</b></span><span class="go">See my site</span></span></button>
+<button class="sk rv" data-open="web"><span class="cap"><span><b>Frontend Web Development</b></span><span class="go">See my site</span></span></button>
+</div>
+</div></section>
+
+<section id="work"><div class="wrap">
+<h2 class="rv">Selected work</h2>
+<p class="intro rv">Websites I have built.</p>
+<div class="wall"><div class="row2">
+<a class="site rv" href="https://khubaibmemon630.github.io/my-portfolio/" target="_blank" rel="noopener"><div class="bar"><i></i><i></i><i></i><em>khubaibmemon630.github.io/my-portfolio</em></div><div class="pg"><strong>1st Portfolio Web</strong><small>Frontend development · HTML &amp; CSS · Open live site ↗</small></div></a>
+<div class="note rv" style="--d:.15s"><strong class="serif" style="font-size:2.3rem;line-height:1">Restaurant website</strong><small style="color:var(--gold);margin-top:10px">Frontend development · A website concept for a restaurant</small></div>
+</div></div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+<div><h2 class="rv">About</h2><p class="big rv">My name is Khubaib. I am a beginner frontend web developer and graphic designer. I enjoy creating modern websites and creative designs, and I keep learning new skills to improve my work.</p></div>
+
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<h2 class="rv">Let’s work together</h2>
+<p style="color:var(--mut)">If you want to work with me, contact me below.</p>
+<a class="mail" href="mailto:khubaibmemon655@gmail.com">khubaibmemon655@gmail.com</a><br>
+<a class="btn solid" href="https://wa.me/923319668816">Message on WhatsApp</a>
+</div></section>
+</main>
+
+<div id="mo" hidden role="dialog" aria-modal="true"><button class="x" aria-label="Close">×</button><div class="mb"></div></div>
+<template id="t-video"><h3>Video Editing</h3><p class="s">Videos I have edited.</p><div class="vids"><video class="v" controls playsinline preload="metadata" poster="poster-1.jpg" src="video-1.mp4"></video><video class="v" controls playsinline preload="metadata" poster="poster-3.jpg" src="video-3.mp4"></video><video class="v" controls playsinline preload="metadata" poster="poster-4.jpg" src="video-4.mp4"></video><video class="v" controls playsinline preload="metadata" poster="poster-5.jpg" src="video-5.mp4"></video></div></template>
+<template id="t-graphic"><h3>Graphic Design</h3><p class="s">Pick a design below. It opens here, then choose the next one.</p><div class="gv"><button class="ga" data-rel="-1" aria-label="Previous design">‹</button><img id="gv" src="design-velora.jpg" alt="Selected design"><button class="ga" data-rel="1" aria-label="Next design">›</button></div><div class="gc"><b id="gt">Velora Eau de Parfum · perfume advertisement</b><span id="gn">1 / 3</span></div><div class="gth"><button class="on" data-g="0" data-s="design-velora.jpg" data-t="Velora Eau de Parfum · perfume advertisement"><img src="design-velora.jpg" alt=""></button><button class="" data-g="1" data-s="design-nexa.jpg" data-t="Nexa Eau de Parfum · perfume advertisement"><img src="design-nexa.jpg" alt=""></button><button class="" data-g="2" data-s="banner.jpg" data-t="Modern Business banner · 1920 × 1080 px, made in Photoshop"><img src="banner.jpg" alt=""></button></div></template>
+<template id="t-excel"><h3>Microsoft Excel</h3><p class="s">Two projects. Click one to open it.</p><div class="pjs"><button class="pc" data-p="0"><span class="xt"></span><b>Project 1</b><span class="d">Sales Tracker · dashboard and 40 orders</span></button><button class="pc" data-p="1"><span class="it"></span><b>Project 2</b><span class="d">Inventory Tracker · stock and reorder list</span></button></div><div class="xv" hidden><div class="xh"><button class="bk" data-back>← All projects</button><span class="pn"></span></div><a class="dl" href="sales-tracker.xlsx" download>Download this project (.xlsx) ↓</a><div class="tabs"><button class="on" data-t="dash">Dashboard</button><button data-t="data">Data sheet</button></div><div class="xlw" id="xl"></div></div></template>
+<template id="t-word"><h3>Microsoft Word</h3><p class="s">A brand proposal document made for this portfolio.</p><div class="wd"><div class="wtop"><b>W</b>Velora Brand Proposal.docx</div><div class="wtabs"><i>File</i><i class="on">Home</i><i>Insert</i><i>Design</i><i>Layout</i><i>Review</i><i>View</i></div><div class="wpages">
+<article class="paper"><div class="co">Velora Fragrances</div><div class="tt">Brand Launch Proposal</div><div class="sb">Prepared by Khubaib · Graphic design, video and web</div>
+<h4>1. Executive summary</h4><p>Velora is a premium eau de parfum brand built around luxury, elegance and confidence. This proposal sets out the visual identity, advertising designs and website needed to launch the brand online.</p>
+<h4>2. Objectives</h4><ul><li>Build a recognisable, luxury brand identity.</li><li>Create advertising designs for social media.</li><li>Launch a responsive website with product pages.</li><li>Produce short videos to promote the fragrance.</li></ul></article>
+<article class="paper"><h4>3. Scope of work</h4><table><tr><th>Deliverable</th><th>Details</th><th>Timeline</th></tr><tr><td>Brand identity</td><td>Logo, colours and typography</td><td>Week 1</td></tr><tr><td>Advertising designs</td><td>6 social media posts</td><td>Week 2</td></tr><tr><td>Website</td><td>5-page responsive site</td><td>Weeks 3–4</td></tr><tr><td>Video edits</td><td>3 short vertical videos</td><td>Week 4</td></tr></table>
+<h4>4. Terms</h4><ul><li>50% advance, 50% on delivery.</li><li>Two rounds of revisions are included.</li><li>All source files are handed over at the end.</li></ul><div class="sg">Khubaib</div></article></div></div></template>
+<template id="t-ppt"><h3>Microsoft PowerPoint</h3><p class="s">Sample slides made for this portfolio.</p><div class="deck"><div class="slide on"><h4>Business Growth Plan</h4><p>A sample presentation</p></div><div class="slide"><h4>Our focus</h4><ul><li>Clear ideas</li><li>Clean design</li><li>On-time delivery</li></ul></div><div class="slide"><h4>Revenue growth</h4><div class="bars"><div style="height:40%"><span>Jan</span></div><div style="height:52%"><span>Feb</span></div><div style="height:49%"><span>Mar</span></div><div style="height:66%"><span>Apr</span></div><div style="height:78%"><span>May</span></div><div style="height:100%"><span>Jun</span></div></div></div></div><div class="nav"><button data-n="-1" aria-label="Previous slide">‹</button><span class="cnt">1 / 3</span><button data-n="1" aria-label="Next slide">›</button></div></template>
+<template id="t-web"><h3>Frontend Web Development</h3><p class="s">HTML and CSS. I build clean, responsive websites.</p><div class="code">&lt;<i>section</i> class="<i>hero</i>"&gt;<br>&nbsp;&nbsp;&lt;<i>h1</i>&gt;Khubaib&lt;/<i>h1</i>&gt;<br>&nbsp;&nbsp;&lt;<i>a</i> href="#work"&gt;View my work&lt;/<i>a</i>&gt;<br>&lt;/<i>section</i>&gt;</div><a class="site" href="https://khubaibmemon630.github.io/my-portfolio/" target="_blank" rel="noopener"><div class="bar"><i></i><i></i><i></i><em>khubaibmemon630.github.io/my-portfolio</em></div><div class="pg"><strong>1st Portfolio Web</strong><small>Open live site ↗</small></div></a></template>
+<a class="wa" href="https://wa.me/923319668816" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.3-1-2.5s.6-1.8.9-2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg></a>
+<footer>© 2026 Khubaib · Portfolio. All rights reserved.</footer>
+<script src="script.js?v=4"></script>
+</body>
+</html>
